@@ -70,11 +70,10 @@ jobs:
           pip install fermipy
           # git+https://github.com/fermiPy/fermipy.git  
 
-          # This gives us the latest Fermipy
-          # conda update --name test_fermipy -c conda-forge fermipy
 
           # Run Fermipy's tests and save them so they can be reported on the dashboard.
           pytest --junitxml=test_results/fermipy_results.xml -vv --pyargs fermipy
+          pytest --junitxml=threeML_results.xml -vv --pyargs threeML
 
       # The layout for this reporting action works. Not sure if there is something better, but it does a good job for us.
       - name: Publish Test Results Linux

@@ -10,3 +10,7 @@ dependencies:
   - pytest-cov 
   - "regions=<0.12"
   - junit-xml
+  - pip
+  - pip:
+      - git+https://github.com/threeML/threeML.git
+      - git+https://github.com/threeML/astromodels.git
